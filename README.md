@@ -1,73 +1,80 @@
-## Hi, I'm Yusufjon Tolibjonov 👋
+# Hi, I'm Yusufjon 👋
 
-I'm a **Data Analytics & Engineering-oriented** student with a strong background in SQL, databases, and analytical problem-solving.  
+I'm an Electrical & Computer Engineering student interested in building data-driven solutions and exploring the intersection of **Data Engineering, Analytics, and Artificial Intelligence**.
 
-- 🎓 **3rd-year Electrical & Computer Engineering student** (AJOU University, Tashkent)
-- 📊 Strong focus on **Data Analytics, SQL, and databases**
-- 🧠 Analytical mindset with engineering fundamentals
+- 🎓 4th year Electrical & Computer Engineering student at AJOU University, Tashkent
+- 📊 Background in Data Analytics, SQL, Python, and relational databases
+- ⚙️ Interested in data pipelines, data infrastructure, and AI-powered applications
+- 🧠 Currently exploring Machine Learning, NLP, LLMs, and Retrieval-Augmented Generation (RAG)
+
 ---
 
 ## 🔍 Current Focus
-- Advanced **SQL querying & optimization**
-- Relational database concepts
-- Data analysis with **Python**
-- Preparing for **technical interviews & assessments**
+
+- Writing efficient SQL queries and understanding database internals
+- Building data pipelines and exploring ETL workflows
+- Data processing and analysis with Python
+- Understanding Machine Learning and NLP fundamentals
+- Exploring LLM applications, RAG architectures, and AI evaluation
 
 ---
 
-## 🛠 Technical Skills
+## 🛠 Tech Stack
 
-### 📊 Data & Analytics
-- **SQL** 
-- **Databases:** relational modeling, constraints, normalization
-- **Python:** data processing, analysis fundamentals
-- **Analytical thinking:** translating business questions into queries
+### Data & Databases
 
-### 💻 Programming
-- Python
 - SQL
-- JavaScript (background)
+- PostgreSQL
+- MySQL
+- Database design, normalization, and relational modeling
+
+### Programming
+
+- Python
+- JavaScript
 - Java (fundamentals)
 - C/C++ (fundamentals)
 
-### 🔧 Tools
+### Data & Engineering Tools
+
+- Pandas & NumPy
+- Power BI
 - Git & GitHub
-- PostgreSQL / MySQL 
-- VS Code
-- Linux basics
-- MS Office
+- Docker (fundamentals)
+- Apache Airflow (fundamentals)
+- Linux
+
+### AI & Machine Learning
+
+- Machine Learning fundamentals
+- NLP fundamentals
+- LLMs & Prompt Engineering
+- Embeddings & Vector Search
+- RAG (currently learning)
 
 ---
 
-## 📁 Featured Repositories
-Pinned repositories demonstrate:
-- SQL practice and analytical queries
-- Database fundamentals
-- Preparation for real-world data tasks
+## 📂 Projects
 
-Each repository contains:
-- Clean, readable code
-- Clear problem statements
-- README with explanation and logic
+I'm working on projects involving:
 
----
+- **Data Analysis** — exploring datasets, identifying patterns, and answering analytical questions using SQL and Python.
+- **Data Pipelines** — building ETL workflows and exploring data warehouse concepts.
+- **Database Projects** — SQL querying, data cleaning, relational modeling, and database design.
+- **AI Applications** — exploring LLM-powered applications, retrieval systems, and AI-based solutions.
 
-## 🚀 Background
-I started my journey in **frontend development**, but gradually transitioned into **data analytics** after discovering my interest in:
-- structured data
-- problem decomposition
-- logical reasoning
-- decision-driven insights
-
-This transition strengthened my understanding of both **engineering discipline** and **data-driven thinking**.
+Check out my repositories for source code, project documentation, and implementation details.
 
 ---
 
-## 🌱 Learning Roadmap
-- Python for Data Analysis (pandas, NumPy)
-- SQL performance & query optimization
-- Data analytics case studies
-- ETL and data pipelines (intro level)
+## 🌱 Learning Journey
+
+I'm continuously developing my technical foundation through hands-on projects, structured learning, and problem-solving.
+
+Currently exploring how data systems and AI technologies work together to build practical, scalable solutions.
+
+---
+
 
 ---
 
